@@ -1,6 +1,6 @@
 Welcome to the RADweek wiki!
 
-I will add some instructions and code if needed. I will add useful resources [here] as we go.
+I will add some instructions and code if needed. I will add useful resources [here](https://github.com/DanJeffries/RADweek/wiki/Resources) as we go.
 
 The rough schedule will be as follows. . . 
 
