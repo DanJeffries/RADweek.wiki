@@ -4,7 +4,7 @@ We will be using Stacks for the analyses, in my opinion it is the most comprehen
 
 Find the Stacks page and documentation [here](http://catchenlab.life.illinois.edu/stacks/)
 
-And there are a couple of nice papers from the author of Stacks which discusses parameters and their effects on the data.
+And there are a couple of nice papers from the author of Stacks which discuss parameters and their effects on the data.
 
 [Catchen et al. 2013](https://paperpile.com/shared/j7BkFA)  - A good overview of the software
 
