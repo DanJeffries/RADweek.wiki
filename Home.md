@@ -18,4 +18,4 @@ The rough schedule will be as follows. . .
 
 <b>Friday</b> - Continue with analyses and do anything more bespoke with individual datasets.   
 
-Useful MISC scripts will be [here](
+Useful MISC scripts will be [here](https://github.com/DanJeffries/RADweek/wiki/Useful_scripts)
