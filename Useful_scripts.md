@@ -15,7 +15,7 @@ Barcode_2 "tab" Sample_2_name
 Barcode_3 "tab" Sample_3_name  
 ....
 
-We use the [process_radtags](http://catchenlab.life.illinois.edu/stacks/comp/process_radtags.php) script from Stacks to do this, see [here](http://catchenlab.life.illinois.edu/stacks/comp/process_radtags.php). Essentially it checks all reads for the unique barcode and the cut site, and then puts them into a file corresponding to each sample. An example command is below:
+We use the [process_radtags](http://catchenlab.life.illinois.edu/stacks/comp/process_radtags.php) script from Stacks. Essentially it checks all reads for the unique barcode and the cut site, and then puts them into a file corresponding to each sample. An example command is below:
 
 `process_radtags -p . -i gzfastq -b barcodes.txt -o demultiplexed/ -cqr -e sbfI > Process_radtags.log 2>&1 &`
 
@@ -54,4 +54,18 @@ The Cstacks step essentially finds homologous loci across all samples. It produc
 The Cstacks command line format is a little annoying, so here is a script to make it automatically. You need the Ustacks outputs, a file containing a list of all the samples in the dataset, and you need to tell it what value to use for the mismatch parameter `-n`, and how many threads to use (`-p`). Here is how to run the Cstacks script maker. . . 
 
 `python ~/myscripts/RADscriptmakers/Cstacks_script_maker.py /FULL/path/to/Ustacks_outputs/ /FULL/path/to/sample_list <n_value> <p_value>` 
+
+So this will create a script called `Cstacks_script.sh`. You can then run this like so:
+
+`sh Cstacks_script.sh > cstacks.log 2>&1 &` 
+
+(remembering to capture all outputs to the log file).
+
+Note that this step is not as easily parallelised as the Ustacks step. So it will run for quite a long time. It is best to start it and let it run overnight, but it may take 24-48 hrs for large datasets. The genetic diversity within the dataset also affects the running time. At UNIL, it is best to run this step on dee-serv04 if possible, as there are no queue time limits.
+
+### Running [Sstacks](http://catchenlab.life.illinois.edu/stacks/comp/sstacks.php)
+
+
+
+
 
