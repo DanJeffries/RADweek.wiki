@@ -29,5 +29,23 @@ and the `> Process_radtags.log 2>&1 &` tells the program to write both STDOUT an
 
 ### Running Ustacks
 
-Ustacks clusters reads in
+Ustacks clusters reads in each sample into loci, based on the parameters you give it - it is one of the most important steps in the pipeline, so it is worth considering carefully which values you use for each parameter. The most important two parameters are probably `-M` and `-m` which correspond to the mismatch allowed between two alleles of the same locus, and the minimum coverage for a stack to be retained respecitively. 
+
+Ustacks must be run independently for each sample, and each run is independent of the others, so they can be run in parallel to save time. If using a cluster, we can submit each sample as an independent job, and save a huge amount of time. 
+
+So, if using the LSF cluster at UNIL, we need to make BSUB scripts for each sample, containing the Ustacks command. There is a script here: `/home/djeffrie/myscripts/parallel_Ustacks.sh` which needs the directory containing the fastq files and a number from which to start allocating sample ID's. This script will make a bsub script for each sample, and put them in the bsub_scripts folder where the fastqs are located. So run it like this:
+
+`/home/djeffrie/myscripts/parallel_Ustacks.sh /FULL/path/to/fastqs 1`
+
+You can then submit all the scripts to the LSF clustering queues. The queues will then take care of running things in parallel across the cluster, and queue jobs appropriately. 
+
+You can submit all the bsub scripts like this
+
+`for i in *scripts.sh; do bsub < $i; done` 
+
+(run this command in the same directory as the bsub scripts)
+
+So that will submit all scripts to the cluster. You then just have to wait (hopefully not too long).
+
+### Cstacks
 
