@@ -15,7 +15,7 @@ Barcode_2 "tab" Sample_2_name
 Barcode_3 "tab" Sample_3_name  
 ....
 
-We use the "process_radtags" script from Stacks to do this, see [here](http://catchenlab.life.illinois.edu/stacks/comp/process_radtags.php). Essentially it checks all reads for the unique barcode and the cut site, and then puts them into a file corresponding to each sample. An example command is below:
+We use the [process_radtags](http://catchenlab.life.illinois.edu/stacks/comp/process_radtags.php) script from Stacks to do this, see [here](http://catchenlab.life.illinois.edu/stacks/comp/process_radtags.php). Essentially it checks all reads for the unique barcode and the cut site, and then puts them into a file corresponding to each sample. An example command is below:
 
 `process_radtags -p . -i gzfastq -b barcodes.txt -o demultiplexed/ -cqr -e sbfI > Process_radtags.log 2>&1 &`
 
@@ -47,6 +47,11 @@ You can submit all the bsub scripts like this
 
 So that will submit all scripts to the cluster. You then just have to wait (hopefully not too long).
 
-### Cstacks
+### Running [Cstacks](http://catchenlab.life.illinois.edu/stacks/comp/cstacks.php)
 
-The Cstacks step
+The Cstacks step essentially finds homologous loci across all samples. It produces a catalog of all loci found in all samples, and lists which samples have data for every locus. It initialises the catalog by just adding the first sample, it then searches the loci of a second sample against the first. Where a locus from sample 2 matches a locus that is already in the catalog from sample 1 (within the distance specified by the mismatch parameter `-n`, it adds the information to that existing locus. If a sample 2 locus does not match anything already in the catalog, it is added to the catalog as a new locus. This process is then repeated for every sample in the dataset. 
+
+The Cstacks command line format is a little annoying, so here is a script to make it automatically. You need the Ustacks outputs, a file containing a list of all the samples in the dataset, and you need to tell it what value to use for the mismatch parameter `-n`, and how many threads to use (`-p`). Here is how to run the Cstacks script maker. . . 
+
+`python ~/myscripts/RADscriptmakers/Cstacks_script_maker.py /FULL/path/to/Ustacks_outputs/ /FULL/path/to/sample_list <n_value> <p_value>` 
+
