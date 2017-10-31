@@ -8,9 +8,9 @@ First, you want to download fastq.gz from the GTF archive . . . we do this with 
 
 And then you want to demultiplex the files. To do this you need the raw data fastq files (normally gzipped), and a file with the format:
 
-Barcode_1   Sample_1_name  
-Barcode_2   Sample_2_name  
-Barcode_3   Sample_3_name  
+Barcode_1*Tabspace*Sample_1_name  
+Barcode_2*Tabspace*Sample_2_name  
+Barcode_3*Tabspace*Sample_3_name  
 ....
 
 We use the "process_radtags" script from Stacks to do this, see [here](http://catchenlab.life.illinois.edu/stacks/comp/process_radtags.php). Essentially it checks all reads for the unique barcode and the cut site, and then puts them into a file corresponding to each sample. An example command is below:
