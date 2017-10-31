@@ -18,9 +18,9 @@ We use the "process_radtags" script from Stacks to do this, see [here](http://ca
 `process_radtags -p . -i gzfastq -b barcodes.txt -o demultiplexed/ -cqr -e sbfI > Process_radtags.log 2>&1 &`
 
 where `-i` is the input file type
-`-b` is the barcode file . \n
-`-o` is the output directory . 
-`cqr` are the flags for removing low quality reads . 
-`-e` is to specify the enzyme . 
+`-b` is the barcode file  
+`-o` is the output directory  
+`cqr` are the flags for removing low quality reads  
+`-e` is to specify the enzyme  
 
 and the `> Process_radtags.log 2>&1 &` tells the program to write both STDOUT and STDERR to a log file.
