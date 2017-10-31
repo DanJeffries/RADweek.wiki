@@ -6,6 +6,8 @@ First, you want to download fastq.gz from the GTF archive . . . we do this with 
 
 `for i in $(cat URLs.txt); do wget $i; done`
 
+### Demultiplexing samples
+
 And then you want to demultiplex the files. To do this you need the raw data fastq files (normally gzipped), and a file with the format:
 
 Barcode_1 "tab" Sample_1_name  
