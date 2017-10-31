@@ -27,7 +27,7 @@ where `-i` is the input file type
 
 and the `> Process_radtags.log 2>&1 &` tells the program to write both STDOUT and STDERR to a log file.
 
-### Running Ustacks
+### Running [Ustacks](http://catchenlab.life.illinois.edu/stacks/comp/ustacks.php)
 
 Ustacks clusters reads in each sample into loci, based on the parameters you give it - it is one of the most important steps in the pipeline, so it is worth considering carefully which values you use for each parameter. The most important two parameters are probably `-M` and `-m` which correspond to the mismatch allowed between two alleles of the same locus, and the minimum coverage for a stack to be retained respecitively. 
 
@@ -49,3 +49,4 @@ So that will submit all scripts to the cluster. You then just have to wait (hope
 
 ### Cstacks
 
+The Cstacks step
