@@ -8,7 +8,7 @@ First, you want to download fastq.gz from the GTF archive . . . we do this with 
 
 ### Demultiplexing samples
 
-And then you want to demultiplex the files. To do this you need the raw data fastq files (normally gzipped), and a file with the format:
+To demultiplex, you need the raw data fastq files (normally gzipped), and a file with the format:
 
 Barcode_1 "tab" Sample_1_name  
 Barcode_2 "tab" Sample_2_name  
