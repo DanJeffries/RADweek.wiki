@@ -35,13 +35,13 @@ Ustacks must be run independently for each sample, and each run is independent o
 
 So, if using the LSF cluster at UNIL, we need to make BSUB scripts for each sample, containing the Ustacks command. There is a script here: `/home/djeffrie/myscripts/parallel_Ustacks.sh` which needs the directory containing the fastq files and a number from which to start allocating sample ID's. This script will make a bsub script for each sample, and put them in the bsub_scripts folder where the fastqs are located. So run it like this:
 
-`/home/djeffrie/myscripts/parallel_Ustacks.sh /FULL/path/to/fastqs 1`
+`sh /home/djeffrie/myscripts/parallel_Ustacks.sh /FULL/path/to/fastqs 1`
 
 You can then submit all the scripts to the LSF clustering queues. The queues will then take care of running things in parallel across the cluster, and queue jobs appropriately. 
 
 You can submit all the bsub scripts like this
 
-`for i in *scripts.sh; do bsub < $i; done` 
+`for i in *script.sh; do bsub < $i; done` 
 
 (run this command in the same directory as the bsub scripts)
 
