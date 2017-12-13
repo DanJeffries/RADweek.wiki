@@ -1,6 +1,6 @@
 # Running Stacks at Lausanne: common practice and useful scripts
 
-Here are a few useful scripts to use in the process of running RADdata through our pipeline.
+Here are a few useful scripts to use in the process of running RADdata through Stacks on the Lausanne infrastructure.
 
 ### Getting the data
 
