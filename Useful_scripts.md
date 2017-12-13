@@ -142,7 +142,7 @@ to see help information. An example command might look like this:
 
 `python ~/myscripts/RADweek/Summary_plotter.py /scratch/beegfs/monthly/djeffrie/RADseq_datasets/Yberica/Stacks/Populations_all/batch_1.vcf 1111 False` 
 
-This will generate an output like the one below
+This will generate an output like the one below. Click [here](https://github.com/DanJeffries/RADweek/blob/master/Summary_plotter_example.png) to take a closer look:
 
 [[https://github.com/DanJeffries/RADweek/blob/master/Summary_plotter_example.png]]
 
