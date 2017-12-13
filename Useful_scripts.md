@@ -89,6 +89,23 @@ You should see something like this:
 
 ```
 
+Where `batch_1` is the prefix of the catalog, which only has 3 files. 
+
+
+### Running [Populations](http://catchenlab.life.illinois.edu/stacks/comp/populations.php)
+
+Populations is the step where all the interesting stuff happens (hopefully) and is capable of giving you outputs for a large number of applications in a lot of formats. 
+
+Essentially what we do in populations is filter the catalog for loci which are present in a certain number of samples, and fit some quality checking filters like minimum depth of coverage, and genotype patterns which tell them apart from artifacts. 
+
+Running just the command `populations` will give you the help (or see the populations website linked above). You will see that there are lots of options. So here are the ones most important for us to consider:
+
+```
+- P  path to the stacks outputs from the steps above.
+- O  path to write populations outputs to
+- M  path to the popmap file - very important, has all samples to be included in the populations analyses and the populations that they correspond to. These population assignments will be used to calculate F-statistics so it is very important to get them right
+
+
 
 
 
