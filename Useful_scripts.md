@@ -109,7 +109,9 @@ Running just the command `populations` will give you the help (or see the popula
 ## Filtering loci
 -p  The minimum number of populations that a RADtag has to be present in for it to be included in the final SNP dataset
 -r  The minimum proportion of individuals in a population that a RADtag must be present in for it to be counted for that population. 
-    <i>NOTE: the -r filter is performed before the -p filter in the algorithm</i>
+
+    NOTE: the -r filter is performed before the -p filter in the algorithm
+
 -m  The minimum read depth for a locus (2n)
 --min_maf The lower threshold for the minor allele frequency (good for getting rid of contamination etc).
 --max_obs_het  The maximum proportion of samples (across all populations) that a locus can be heterozygous in (good for removing over-merged loci like paralogs)
