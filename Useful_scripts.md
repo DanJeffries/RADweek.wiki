@@ -101,9 +101,32 @@ Essentially what we do in populations is filter the catalog for loci which are p
 Running just the command `populations` will give you the help (or see the populations website linked above). You will see that there are lots of options. So here are the ones most important for us to consider:
 
 ```
-- P  path to the stacks outputs from the steps above.
-- O  path to write populations outputs to
-- M  path to the popmap file - very important, has all samples to be included in the populations analyses and the populations that they correspond to. These population assignments will be used to calculate F-statistics so it is very important to get them right
+-P  path to the stacks outputs from the steps above.
+-O  path to write populations outputs to
+-M  path to the popmap file - very important, has all samples to be included in the populations analyses and the populations that they correspond to. These population assignments will be used to calculate F-statistics so it is very important to get them right
+-b  batch ID, just use the same one as throughout previous steps 
+
+## Filtering loci
+-p  The minimum number of populations that a RADtag has to be present in for it to be included in the final SNP dataset
+-r  The minimum proportion of individuals in a population that a RADtag must be present in for it to be counted for that population. 
+    <i>NOTE: the -r filter is performed before the -p filter in the algorithm</i>
+-m  The minimum read depth for a locus (2n)
+--min_maf The lower threshold for the minor allele frequency (good for getting rid of contamination etc).
+--max_obs_het  The maximum proportion of samples (across all populations) that a locus can be heterozygous in (good for removing over-merged loci like paralogs)
+-B  If you already know that you do not want to include some loci, put their catalog IDs in a list and submit using this flag. These loci will then not be used in the populations analyses
+-W  If you know which loci you DO want to include, put their IDs in a list and submit using this flag. ONLY those loci will be used, none of the other filters (-p, -r, --min_maf, --max_obs_het) will be applied.
+
+## Output options
+
+--vcf  Variant call format (VCF). Can be easily filtered further using something like VCF tools.
+--plink  PLINK format, taken by many popgen programs. 
+....
+```
+
+There are plenty more options, including the ability to calculate Fstats, p-values etc. Take a look at the manual for these.
+
+
+
 
 
 
