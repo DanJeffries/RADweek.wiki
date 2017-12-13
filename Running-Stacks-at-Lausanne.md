@@ -152,6 +152,13 @@ to see help information. An example command might look like this:
 
 This will generate an output like the one below. Download from [here](https://github.com/DanJeffries/RADweek/blob/master/Summary_plotter_example.png) to take a closer look:
 
+From top to bottom the plots are:
+- Missing data per sample
+- N heterozygous loci per sample
+- Locus coverage per sample
+- Coverage Vs Heterozygosity (per sample bottom left)
+- Coverage Vs Heterozygosity (per locus bottom right)
+
 [[https://github.com/DanJeffries/RADweek/blob/master/Summary_plotter_example.png]]
 
 I recommend you run populations several times and either run this script or make plots of your own each time to evaluate how your filtering parameters are behaving and if they are appropriate. 
