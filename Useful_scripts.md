@@ -144,7 +144,7 @@ to see help information. An example command might look like this:
 
 This will generate an output like the one below
 
-[[https://github.com/DanJeffries/RADweek/blob/master/batch_1_VCF_summary_stats.pdf]]
+[[https://github.com/DanJeffries/RADweek/blob/master/Summary_plotter_example.png]]
 
 
 
