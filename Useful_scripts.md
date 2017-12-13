@@ -53,7 +53,7 @@ The Cstacks step essentially finds homologous loci across all samples. It produc
 
 The Cstacks command line format is a little annoying, so here is a script to make it automatically. You need the Ustacks outputs, a file containing a list of all the samples in the dataset, and you need to tell it what value to use for the mismatch parameter `-n`, and how many threads to use (`-p`). Here is how to run the Cstacks script maker. . . 
 
-`python ~/myscripts/RADscriptmakers/Cstacks_script_maker.py /FULL/path/to/Ustacks_outputs/ /FULL/path/to/sample_list <n_value> <p_value>` 
+`python ~/myscripts/RADscriptmakers/Cstacks_script_maker.py /FULL/path/to/Ustacks_inputs/ /FULL/path/to/Ustacks_outputs/ /FULL/path/to/sample_list <n_value> <p_value>` 
 
 So this will create a script called `Cstacks_script.sh`. You can then run this like so:
 
