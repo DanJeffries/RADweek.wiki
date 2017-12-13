@@ -127,6 +127,23 @@ Running just the command `populations` will give you the help (or see the popula
 
 There are plenty more options, including the ability to calculate Fstats, p-values etc. Take a look at the manual for these.
 
+I tend to run populations on the front end of one of the dee-servers (dee-serv04 or dee-serv06 usually). It doesn't take very long and you are likely going to have to run it several times to tweak your filtering parameters, so its easier to do this on a frontend. 
+
+
+## Post-Stacks analyses
+
+What comes next really depends on the questions behind the data. But one thing that is always worth doing is looking at the amount of missing data in your samples, the amount of heterozygosity, and the read coverage across samples. In many cases there will be one or two samples which have lower coverages and thus, a lot of missing data. In such cases, it is often best to remove these samples as they can cause quite a few loci to be filtered for bot being present in enough samples. You can retrieve, in some cases, over 1000 extra loci just by removing a few bad samples. 
+
+To facilitate this process, I wrote a python script to generate some summary plots from the VCF file from populations. 
+
+run
+`python home/djeffrie/myscripts/RADweek/Summary_plotter.py`
+to see help information. An example command might look like this:
+
+`python ~/myscripts/RADweek/Summary_plotter.py /scratch/beegfs/monthly/djeffrie/RADseq_datasets/Yberica/Stacks/Populations_all/batch_1.vcf 1111 False` 
+
+
+
 
 
 
