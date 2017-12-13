@@ -65,6 +65,32 @@ Note that this step is not as easily parallelised as the Ustacks step. So it wil
 
 ### Running [Sstacks](http://catchenlab.life.illinois.edu/stacks/comp/sstacks.php)
 
+Sstacks is the quickest and simplest step of the pipeline. It simply searches the samples back against the catalog that we just made with Cstacks. Like the Ustacks step, Sstacks is run independently for each sample, which again means that we can submit each sample to the cluster as a separate job, making it a highly parrallelisable step! The process is the same as with Ustacks, we use a script to make a bsub script for each sample, and submit them all at the same time. Run the script-maker script like this:
+
+`sh /home/djeffrie/myscripts/parallel_Ustacks.sh /FULL/path/to/stacks_outputs`
+
+It will make a folder called `Sstacks_bsub_scripts` and fill it with bsub scripts for each sample. We can then move into this directory, and submit the jobs with a for loop like so:
+
+`for i in *script.sh; do bsub < $i; done`
+
+For each sample, Sstacks will add a 5th file to the directory where the other stacks outputs are, a `*matches.tsv.gz` file, which records which catalog locus the loci from that individual sample match to and some genotype information. We should now have 5 files for every sample - it is worth checking this because unless you look through the bsub logs for each job (which will take a very long time), you won't know if Sstacks failed for some reason in some samples. A quick way to check is to run this one liner, which just counts the number of files for each sample prefix:
+
+ls *tsv.gz | cut -f1 -d'.' | uniq -c | less
+
+You should see something like this:
+
+```
+5   sample_1
+5   sample_2
+5   sample_3
+3   batch_1
+5   sample_4
+...
+
+```
+
+
+
 
 
 
