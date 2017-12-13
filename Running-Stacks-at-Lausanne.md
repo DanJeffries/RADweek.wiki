@@ -2,7 +2,7 @@
 
 Here are a few useful scripts to use in the process of running RADdata through Stacks on the Lausanne infrastructure.
 
-Note that this is a more-than-brief overview of the possibilities available when using Stacks, and covers most common use cases only. Before running each step you should read the papers linked to in [Resources](https://github.com/DanJeffries/RADweek/wiki/Resources) and read the manual for each step, linked to in the headers below.
+Note that this is a more-than-brief overview of the possibilities available when using Stacks, and covers most common use cases only. Before running the pipeline you should read the papers linked to in [Resources](https://github.com/DanJeffries/RADweek/wiki/Resources) and read the manual for each step, linked to in the headers below.
 
 ### Getting the data
 
