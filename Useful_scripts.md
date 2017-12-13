@@ -146,8 +146,7 @@ This will generate an output like the one below. Download from [here](https://gi
 
 [[https://github.com/DanJeffries/RADweek/blob/master/Summary_plotter_example.png]]
 
-
-
+I recommend you run populations several times and either run this script or make plots of your own each time to evaluate how your filtering parameters are behaving and if they are appropriate. 
 
 
 
