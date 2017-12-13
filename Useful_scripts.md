@@ -144,7 +144,7 @@ to see help information. An example command might look like this:
 
 This will generate an output like the one below
 
-[[https://github.com/DanJeffries/SIB_LR_workshop/blob/master/yellow-catfish/ALLMAPS_example.png]]
+[[https://github.com/DanJeffries/RADweek/blob/master/batch_1_VCF_summary_stats.pdf]]
 
 
 
