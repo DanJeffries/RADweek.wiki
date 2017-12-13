@@ -2,6 +2,8 @@
 
 Here are a few useful scripts to use in the process of running RADdata through Stacks on the Lausanne infrastructure.
 
+Note that this is a more-than-brief overview of the possibilities available when using Stacks, and covers most common use cases only. Before running each step you should read the papers linked to in [Resources](https://github.com/DanJeffries/RADweek/wiki/Resources) and read the manual for each step, linked to in the headers below.
+
 ### Getting the data
 
 First, you want to download fastq.gz from the GTF archive . . . we do this with wget. First, copy all of the URLs from the GTF website into a text file on the cluster (or wherever you are working). We then loop over the text file (`URLs.txt`) with a little bash one-liner and use `wget` to pull down each file. 
