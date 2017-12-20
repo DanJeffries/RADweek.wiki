@@ -75,7 +75,7 @@ Note that this step is not as easily parallelised as the Ustacks step. So it wil
 
 Sstacks is the quickest and simplest step of the pipeline. It simply searches the samples back against the catalog that we just made with Cstacks. Like the Ustacks step, Sstacks is run independently for each sample, which again means that we can submit each sample to the cluster as a separate job, making it a highly parrallelisable step! The process is the same as with Ustacks, we use a script to make a bsub script for each sample, and submit them all at the same time. Run the script-maker script like this:
 
-`sh /home/djeffrie/myscripts/parallel_Ustacks.sh /FULL/path/to/stacks_outputs`
+`sh /home/djeffrie/myscripts/parallel_Sstacks.sh /FULL/path/to/stacks_outputs`
 
 It will make a folder called `Sstacks_bsub_scripts` and fill it with bsub scripts for each sample. We can then move into this directory, and submit the jobs with a for loop like so:
 
