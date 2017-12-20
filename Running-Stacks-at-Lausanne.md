@@ -23,7 +23,7 @@ We use the [process_radtags](http://catchenlab.life.illinois.edu/stacks/comp/pro
 
 `process_radtags -p . -i gzfastq -b barcodes.txt -o demultiplexed/ -cqr -e sbfI > Process_radtags.log 2>&1 &`
 
-where:
+where:  
 `-i` is the input file type  
 `-b` is the barcode file  
 `-o` is the output directory  
