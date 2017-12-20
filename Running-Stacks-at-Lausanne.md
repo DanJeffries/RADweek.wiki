@@ -27,7 +27,7 @@ where:
 `-i` is the input file type  
 `-b` is the barcode file  
 `-o` is the output directory  
-`cqr` are the flags for removing low quality reads  
+`-cqr` are the flags for removing low quality reads  
 `-e` is to specify the enzyme  
 
 and the `> Process_radtags.log 2>&1 &` tells the program to write both STDOUT and STDERR to a log file.
