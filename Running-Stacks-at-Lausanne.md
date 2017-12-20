@@ -44,7 +44,7 @@ So, if using the LSF cluster at UNIL, we need to make BSUB scripts for each samp
 
 `sh /home/djeffrie/myscripts/parallel_Ustacks.sh /FULL/path/to/fastqs 1`
 
-<b>NOTE: Sample IDs must be unique, having the same ID in two samples of the same catalog will screw up the pipeline and you will have to start again from this step, so be very careful if you ever run Ustacks on samples in more than one batch!</b>
+<b>NOTE: Sample IDs must be unique, having the same ID in two samples of the same catalog will screw up the pipeline and you will have to start again from this step, so be very careful if you ever run Ustacks on samples in more than one batch! The ID 0 cannot be used. </b>
 
 You can then submit all the scripts to the LSF clustering queues. The queues will then take care of running things in parallel across the cluster, and queue jobs appropriately. 
 
