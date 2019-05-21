@@ -1,21 +1,9 @@
 Welcome to the RADweek wiki!
 
-I will add some instructions and code if needed. I will add useful resources [here](https://github.com/DanJeffries/RADweek/wiki/Resources) as we go.
+This page was originally set up for a small workshop run at Unil. 
 
-The rough schedule will be as follows. . . 
+There are some useful resources [here](https://github.com/DanJeffries/RADweek/wiki/Resources) which you should read before proceeding.
 
-<b>Monday</b> - Download, demultiplex data (not much to do, just a lot of waiting)  
+And the main tutorial can be found [here](https://github.com/DanJeffries/RADweek/wiki/Running-Stacks-at-Lausanne). Note that this tutorial has general info on the Stacks pipeline, but also specific information on how to run it on the Unil cluster. 
 
-<b>Tuesday</b> - Ustacks (de-novo construction of loci and SNP calling within samples)  
-
-<b>Tuesday</b> (overnight) - Cstacks (combining all loci across samples).  
-
-<b>Wednesday</b> - Sstacks (searching all loci back against the catalog to find homology)  
-
-<b>Wednesday</b> - Populations (filtering SNPs and generating pop gen stats)  
-
-<b>Thursday</b> - Data exploration, and perhaps some specific sex-based analyses  
-
-<b>Friday</b> - Continue with analyses and do anything more bespoke with individual datasets.   
-
-Useful MISC scripts will be [here](https://github.com/DanJeffries/RADweek/wiki/Useful_scripts)
+At a few points in the tutorial we will use some custom scripts, which can be found [here](https://github.com/DanJeffries/RADweek/wiki/Useful_scripts).
